@@ -1,113 +1,40 @@
-import Vue from 'vue'
-import Router from 'vue-router'
-import Home from '../pages/home'
-import About from '../pages/about'
-import Skills from '../pages/skills'
-import Experience from '../pages/experience'
-import Projects from '../pages/projects'
-import PageNotFound from '../pages/not-found.vue'
+import { createRouter, createWebHistory } from 'vue-router'
+import navigation from '../data/navigation.js'
 
-Vue.use(Router)
+const Home = () => import('../pages/home.vue')
+const Profile = () => import('../pages/profile.vue')
+const Projects = () => import('../pages/projects.vue')
+const FieldNotes = () => import('../pages/field-notes.vue')
+const Intelligence = () => import('../pages/intelligence.vue')
+const Resume = () => import('../pages/resume.vue')
+const Contact = () => import('../pages/contact.vue')
+const NotFound = () => import('../pages/not-found.vue')
 
-export default new Router({
-  mode: 'history',
-  routes: [
-    {
-      path: '/',
-      name : 'home',
-      component : Home,
-      meta : {
-        requiresAuth: false,
-        title : "codeandrew.github.io",
-        metaTags: [
-          {
-            name: 'Home',
-            content: 'Jean Andrew Fuentes FullStack Web Developer'
-          }
-        ]
-      }
-    },
-    {
-      path: '/about',
-      name : 'about',
-      component : About,
-      meta : {
-        requiresAuth: false,
-        title : "About Me",
-        metaTags: [
-          {
-            name: 'about',
-            content: 'Jean Andrew Fuentes FullStack Web Developer'
-          }
-        ]
-      }
-    },
-    {
-      path: '/skills',
-      name : 'skills',
-      component : Skills,
-      meta : {
-        requiresAuth: false,
-        title : "My Skill",
-        metaTags: [
-          {
-            name: 'skills',
-            content: 'My Skills'
-          }
-        ]
-      }
+const routes = [
+  { path: '/', redirect: '/profile' },
+  { path: '/about', redirect: '/profile' },
+  { path: '/skills', redirect: '/profile' },
+  { path: '/experience', redirect: '/profile' },
+  { path: '/home', name: 'home', component: Home, meta: { title: '0xj4f / home' } },
+  { path: '/profile', name: 'profile', component: Profile, meta: { title: '0xj4f / profile' } },
+  { path: '/projects', name: 'projects', component: Projects, meta: { title: '0xj4f / projects' } },
+  { path: '/field-notes', name: 'field-notes', component: FieldNotes, meta: { title: '0xj4f / field-notes' } },
+  { path: '/intelligence', name: 'intelligence', component: Intelligence, meta: { title: '0xj4f / intelligence' } },
+  { path: '/resume', name: 'resume', component: Resume, meta: { title: '0xj4f / resume' } },
+  { path: '/contact', name: 'contact', component: Contact, meta: { title: '0xj4f / contact' } },
+  { path: '/:pathMatch(.*)*', name: 'not-found', component: NotFound, meta: { title: '0xj4f / 404' } }
+]
 
-    },
-    {
-      path: '/experience',
-      name : 'experience',
-      component : Experience,
-      meta : {
-        requiresAuth: false,
-        title : "My Experiences",
-        metaTags: [
-          {
-            name: 'experience',
-            content: 'My Experience'
-          }
-        ]
-      }
-
-    },
-    {
-      path: '/projects',
-      name : 'projects',
-      component : Projects,
-      meta : {
-        requiresAuth: false,
-        title : "Projects",
-        metaTags: [
-          {
-            name: 'Projects',
-            content: 'codeandrew projects'
-          }
-        ]
-      }
-    },
-    {
-      path : '*',
-      name : 'page not found',
-      component : PageNotFound
-    },
-    {
-      path : '/docs',
-      name : 'home',
-      component : Home,
-      meta : {
-        requiresAuth: false,
-        title : "Codeandrew.github.io",
-        metaTags: [
-          {
-            name: 'Home',
-            content: 'Jean Andrew Fuentes FullStack Web Developer'
-          }
-        ]
-      }
-    }
-  ]
+const router = createRouter({
+  history: createWebHistory(),
+  routes
 })
+
+router.afterEach((to) => {
+  if (to.meta?.title) document.title = to.meta.title
+})
+
+// Expose so SidebarNav doesn't need to import the data module separately.
+router.navigation = navigation
+
+export default router

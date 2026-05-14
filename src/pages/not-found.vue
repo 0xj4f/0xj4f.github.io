@@ -1,25 +1,25 @@
-<template lang="html">
-  <main class="article not-found">
-    <div class="container">
-      <h1>Error 404</h1>
-      <placeholder :subheader="subheader" />
-      <h4>Let's get outta here </h4>
-    </div>
-  </main>
+<template>
+  <section class="page">
+    <EmptyState
+      slug="404"
+      heading="No such file or directory."
+      :message="`root@0xj4f: cat ${$route.path} → not found`"
+    />
+    <p class="link"><RouterLink to="/profile">→ back to /profile</RouterLink></p>
+  </section>
 </template>
 
-<script>
-export default {
-  data(){
-    return {
-      subheader : 'Page not found'
-    }
-  }
-}
+<script setup>
+import EmptyState from '@/components/EmptyState.vue'
 </script>
 
-<style lang="css">
-.not-found {
-  padding-top: 160px;
+<style scoped>
+.link {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  margin-top: 8px;
+}
+.link :deep(a) {
+  color: var(--accent);
 }
 </style>

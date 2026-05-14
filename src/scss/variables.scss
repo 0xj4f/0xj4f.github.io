@@ -1,30 +1,36 @@
-//fonts
-$raleway : 'Raleway', sans-serif;
-$open-sans: 'Open Sans', sans-serif;
-$montserrat: 'Montserrat', sans-serif;
-$ubuntu: 'Ubuntu', sans-serif;
-$lato: 'Lato', sans-serif;
+// ---------------------------------------------------------------------------
+// 0xj4f design tokens — SCSS-side. Runtime theme switching uses the
+// CSS custom properties declared in components/global.scss instead.
+// ---------------------------------------------------------------------------
 
+// Fonts
+$font-mono: 'JetBrains Mono', 'IBM Plex Mono', 'Fira Code', 'Menlo', monospace;
+$font-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
 
-//colors
+// Core palette (dark theme defaults)
+$bg-black: #0a0a0a;
+$bg-elevated: #111111;
+$fg-white: rgba(255, 255, 255, 0.92);
+$fg-muted: rgba(255, 255, 255, 0.55);
+$fg-dim: rgba(255, 255, 255, 0.35);
+$border-soft: rgba(255, 255, 255, 0.08);
+$border-mid: rgba(255, 255, 255, 0.14);
 
-$dirty-white : #f8f8f8;
-$gray : #eee;
-$black : #000;
-$white: #fff;
-$shiny-gray : rgba(255, 255, 255, 0.65);
+// Accents
+$accent-yellow: #f5a623;   // primary brand accent (mockup buttons, progress bars, highlights)
+$accent-amber: #d4901e;
+$accent-blue: #3b82f6;     // PART DEV
+$accent-red: #ef4444;      // PART SEC
+$accent-green: #22c55e;    // PART OPS
+$accent-orange: #f97316;   // misc timeline nodes
 
-$light-brass : #cbb682;
-$brass : #a08c5b;
-$dark-brass : #785f37;
+// Layout
+$sidebar-width: 220px;
+$topbar-height: 56px;
+$terminal-height: 36px;
 
-$primary-color : $shiny-gray;
-$secondary-color : $black;
-$tertiary-color : $dark-brass;
-
-$font-color : $shiny-gray;
-
-//responsive
-
-$break-mobile-large : 640px;
-$break-small-desktop : 991px;
+// Breakpoints
+$break-mobile: 640px;
+$break-tablet: 768px;
+$break-desktop: 1024px;
+$break-wide: 1280px;

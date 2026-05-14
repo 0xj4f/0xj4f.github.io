@@ -1,23 +1,13 @@
-<template lang="html">
-  <main class="article projects">
-    <div class="container">
-      <placeholder :subheader="subheader" />
-    </div>
-  </main>
+<template>
+  <section class="page">
+    <EmptyState
+      slug="/projects"
+      heading="Projects grid in progress."
+      message="aws_enumerator · bl4ckb4g · wazuh_siemlabs · offensive_security_python · ai_intelligence_system — landing here next."
+    />
+  </section>
 </template>
 
-<script>
-export default {
-  data(){
-    return {
-      subheader : 'Page still in construction'
-    }
-  },
-
-}
+<script setup>
+import EmptyState from '@/components/EmptyState.vue'
 </script>
-
-<style lang="css">
-
-
-</style>

@@ -1,0 +1,61 @@
+.top-bar {
+  position: fixed;
+  top: 0;
+  left: var(--sidebar-width);
+  right: 0;
+  height: var(--topbar-height);
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  z-index: 15;
+
+  .terminal-preview {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--fg-muted);
+
+    .user {
+      color: var(--accent-green);
+    }
+    .host {
+      color: var(--fg);
+    }
+    .command {
+      color: var(--fg);
+    }
+  }
+
+  .actions {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    .icon-btn {
+      background: transparent;
+      border: none;
+      color: var(--fg-muted);
+      padding: 6px;
+      cursor: pointer;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: color 0.15s ease, background 0.15s ease;
+
+      &:hover {
+        color: var(--accent);
+        background: var(--border);
+      }
+    }
+  }
+}
+
+@media (max-width: $break-tablet) {
+  .top-bar {
+    left: 0;
+    padding: 0 16px;
+  }
+}

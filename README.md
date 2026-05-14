@@ -1,50 +1,26 @@
-# codeandrew-github
+# 0xj4f
 
-> A Vue.js template
+> **Jean Andrew Fuentes** — DevSecOps Engineer. Red Team Learner. Security Automation Builder.
+> Part Dev. Part Sec. Part Ops.
 
-### Dependencies
-- Vue Router
-- Sass
-- BootstrapVue
-- Vuex
-- VueParticles
+Personal cyber-intelligence terminal. Building offensive security tools, cloud attack graphs, detection labs, and AI-assisted intelligence systems.
 
+## Stack
 
+Vue 3 · Vite · Pinia · vue-router 4 · SCSS · `@tsparticles/vue3` · `lucide-vue-next`
 
-## Build Setup
+## Local development
 
-``` bash
-# install dependencies
+```bash
 npm install
-
-# serve with hot reload at localhost:8080
-npm run dev
-
-# build for production with minification
-npm run build
-
-# build for production and view the bundle analyzer report
-npm run build --report
-
-#build for github pages must have build first
-npm run deploy
+npm run dev        # vite dev server on http://localhost:5173
+npm run build      # production build → dist/
+npm run preview    # preview dist/ locally
+npm run deploy     # build + push dist/ to gh-pages branch
 ```
 
-For a detailed explanation on how things work, check out the [guide](http://vuejs-templates.github.io/webpack/) and [docs for vue-loader](http://vuejs.github.io/vue-loader).
+## Layout
 
+The shell is a fixed-chrome SPA — sidebar nav (left), top bar with terminal preview (top), system status panel (bottom-left), terminal prompt (bottom), and a particle network background. Routes swap inside `<main class="app-content">`.
 
-
-### Notes in configuration :
--  In config/index.js changed assetsPublicPath to docs for github pages
-```
-assetsPublicPath: '/docs/',
-```
-
-- In VueParticles include this in webpack.base.conf.js
-```
-{
-  test: /\.js$/,
-  loader: 'babel-loader',
-  include: [resolve('src'), resolve('test'), resolve('node_modules/vue-particles')]
-},
-```
+Source content lives in [src/data/](src/data/) as plain ES modules so updating skills, timeline, certs, or projects never requires touching component code.
