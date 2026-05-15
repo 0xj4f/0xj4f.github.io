@@ -7,7 +7,16 @@ export default {
   avatar: 'https://avatars.githubusercontent.com/u/21142513?v=4',
   tagline: 'A systems thinker, builder and security enthusiast.\nI bridge development, security and operations to build secure, observable and resilient systems.',
   whoami: ['DevSecOps Engineer | Offensive and Defensive Security | Security Automation Builder'],
-  philosophy: 'I believe security is everyone’s responsibility.\nI build tools and automation to understand systems, expose weak paths and make the right way the easy way.',
+  philosophy: [
+    {
+      quote: 'Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat.',
+      attribution: 'Sun Tzu',
+      reflection: 'Learned this the hard way on my OSCP journey — it\'s not enough to learn to hack. You need a tight methodology to enforce it, to save time.'
+    },
+    {
+      quote: 'Fail Fast. Learn Fast.'
+    }
+  ],
   stats: [
     { value: '8+', label: 'Years of Experience', icon: 'Code2' },
     { value: '40+', label: 'Projects', icon: 'TerminalSquare' },
