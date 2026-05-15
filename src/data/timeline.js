@@ -27,14 +27,14 @@ export default [
   },
   {
     years: '2022 - 2023',
-    role: 'Lead DevOps Engineer @ Samsung Research',
+    role: 'DevOps Engineer @ Samsung Research',
     company: '',
-    description: 'Led DevOps initiatives, OpenShift, 5G infra and platform engineering.',
+    description: 'DevOps initiatives, OpenShift, 5G infra and platform engineering.',
     side: 'right',
     accent: 'green'
   },
   {
-    years: '2023 - Present',
+    years: '2023 - 2024',
     role: 'DevSecOps Engineer @ Kyckr',
     company: '',
     description: 'Pipeline as a Service · Vulnerability management · Cloud migration · Security automation.',
@@ -43,9 +43,9 @@ export default [
   },
   {
     years: '2024 - Present',
-    role: 'Red Team Learner & Builder',
+    role: 'DevSecOps Engineer @ Adaptive Financial Consulting Tech',
     company: '',
-    description: 'OSCP path · Offensive security tools · Wazuh labs · AI intelligence systems.',
+    description: 'ISO27001 · NIST-CSF2 · DevSecOps Platform Design · SIEM · Threat Modelling · Security Automation Tools.',
     side: 'right',
     accent: 'red'
   }
