@@ -63,10 +63,10 @@ import profile from '@/data/profile.js'
 
 .tagline {
   font-size: 14px;
-  line-height: 1.6;
+  line-height: 1.65;
   color: var(--fg-muted);
   white-space: pre-line;
-  max-width: 420px;
+  max-width: 540px;
 }
 
 .accent-bar {

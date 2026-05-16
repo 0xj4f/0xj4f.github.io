@@ -6,7 +6,7 @@ export default {
   gmt: 'GMT+8',
   avatar: 'https://avatars.githubusercontent.com/u/21142513?v=4',
   heroTagline: 'I build security tools, automation, and labs.\n\nMost of my work sits between Dev, Sec, and Ops:\nshipping systems, finding weak paths, automating the boring parts,\nand turning messy infrastructure into something I can understand.',
-  tagline: 'I started as a designer, became a software engineer, moved into infrastructure,\nand eventually found my lane in DevSecOps.\n\nToday, I build tools and workflows that help teams see risk earlier,\nship safer systems, and understand where things can break.',
+  tagline: 'I started as a designer, became a software engineer, moved into infrastructure, and eventually found my lane in DevSecOps.\n\nToday, I build tools and workflows that help teams see risk earlier, ship safer systems, and understand where things can break.',
   whoami: ['DevSecOps Engineer | Offensive and Defensive Security | Security Automation '],
   philosophy: [
     {
