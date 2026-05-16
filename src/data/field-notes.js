@@ -44,10 +44,39 @@ export default [
     tags: ['meta', 'writing'],
     excerpt: 'The book that pushed me to start sharing.',
     body: `
-<p>For a long time I read, learned, built — and kept most of it private.</p>
-<p>Then I picked up this book. <em>Steal Like an Artist</em> by Austin Kleon. Simple message, hit hard: nothing is original, everything is built on what came before, and the only way to be part of that chain is to put your work out there.</p>
-<p>That's what pushed me to do this. Update the site. Share the journey. Give something back to open source — even if it's just notes from the lab.</p>
-<p>This is post zero. There will be more.</p>
+<p>For a long time, I learned in private.</p>
+<p>I read, built tools, broke things in labs, took notes, and kept most of it to myself.</p>
+
+<p>Then I picked up <em>Steal Like an Artist</em> by Austin Kleon.</p>
+
+<p>The message was simple, but it hit hard:</p>
+<blockquote>
+<p>nothing is really original.<br>Everything is built from what came before.<br>So if the work helped you, share it.</p>
+</blockquote>
+
+<p>That is what pushed me to update this site.</p>
+
+<p>Not to look polished.<br>Not to pretend I know everything.<br>But to share the journey, document the work, and give something back to the people learning the same things I am learning — even if it starts as messy notes from the lab.</p>
+
+<h2>A little thing about me</h2>
+
+<p>I was not always a programmer.</p>
+<p>But ever since I was a kid, I loved doing things on the computer.</p>
+<p>That never really changed.</p>
+
+<p>Most days, I am still in front of a machine:<br>bashing commands in the terminal,<br>writing shell scripts,<br>automating boring work,<br>playing with Linux,<br>studying networks,<br>cloud infrastructure,<br>security,<br>and how systems are stitched together.</p>
+
+<p>I can code for long hours because I like the rhythm of it.<br>The sound of fingers tapping keys feels like progress.</p>
+
+<p>Now I work as a DevSecOps Engineer.</p>
+
+<p>Part Dev.<br>Part Sec.<br>Part Ops.</p>
+
+<p>I build software.<br>I automate infrastructure.<br>I study how systems break.<br>I create tools that help me understand the attack surface better.</p>
+
+<p>That is the work.<br>This is where I write it down.</p>
+
+<p>This is post zero.<br>There will be more.</p>
 `.trim()
   }
 ]

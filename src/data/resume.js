@@ -76,7 +76,7 @@ export default {
     { label: 'devops', items: ['CI/CD', 'Kubernetes', 'OpenShift', 'Docker', 'Terraform', 'Ansible', 'Monitoring & Logging'] },
     { label: 'cloud', items: ['AWS', 'Azure'] },
     { label: 'programming', items: ['Python', 'Bash', 'JavaScript', 'FastAPI', 'Vue'] },
-    { label: 'ai_intel', items: ['LLM pipelines', 'RAG', 'Knowledge graphs', 'Scoring & tagging systems'] }
+    { label: 'artificial intelligence', items: ['Local LLMs', 'LLM pipelines','Agentic Workflow'] }
   ],
 
   education: {

