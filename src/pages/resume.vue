@@ -19,10 +19,6 @@
           <Printer :size="14" />
           <span>Print Resume</span>
         </button>
-        <a class="cta link-cta" href="/resume/" target="_blank" rel="noopener">
-          <ExternalLink :size="14" />
-          <span>Static Version</span>
-        </a>
       </div>
     </header>
 
@@ -87,7 +83,7 @@
 </template>
 
 <script setup>
-import { Printer, ExternalLink } from 'lucide-vue-next'
+import { Printer } from 'lucide-vue-next'
 import CertBadge from '@/components/CertBadge.vue'
 import profile from '@/data/profile.js'
 import resume from '@/data/resume.js'
