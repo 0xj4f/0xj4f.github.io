@@ -1,11 +1,19 @@
 <template>
-  <div class="terminal-prompt">
-    <span class="user">root@0xj4f</span><span>:&nbsp;</span><span class="command">{{ output }}</span><span class="cursor" aria-hidden="true"></span>
-  </div>
+  <button
+    type="button"
+    class="terminal-prompt"
+    :aria-label="'Open navigation'"
+    @click="ui.togglePalette"
+  >
+    <span class="user">root@0xj4f</span><span>:&nbsp;</span><span class="command cycle">{{ output }}</span><span class="command static">cd&nbsp;</span><span class="cursor" aria-hidden="true"></span>
+  </button>
 </template>
 
 <script setup>
 import { useTypewriter } from '@/composables/useTypewriter.js'
+import { useUiStore } from '@/stores/ui.js'
+
+const ui = useUiStore()
 
 const phrases = [
   'whoami',

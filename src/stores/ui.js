@@ -7,6 +7,7 @@ export const useUiStore = defineStore('ui', () => {
   const initialTheme = (typeof localStorage !== 'undefined' && localStorage.getItem(STORAGE_KEY)) || 'dark'
   const theme = ref(initialTheme)
   const sidebarCollapsed = ref(false)
+  const paletteOpen = ref(false)
 
   if (typeof document !== 'undefined') {
     document.documentElement.setAttribute('data-theme', theme.value)
@@ -29,5 +30,18 @@ export const useUiStore = defineStore('ui', () => {
     sidebarCollapsed.value = !sidebarCollapsed.value
   }
 
-  return { theme, sidebarCollapsed, toggleTheme, toggleSidebar }
+  function openPalette() { paletteOpen.value = true }
+  function closePalette() { paletteOpen.value = false }
+  function togglePalette() { paletteOpen.value = !paletteOpen.value }
+
+  return {
+    theme,
+    sidebarCollapsed,
+    paletteOpen,
+    toggleTheme,
+    toggleSidebar,
+    openPalette,
+    closePalette,
+    togglePalette
+  }
 })

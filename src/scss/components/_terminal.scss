@@ -14,6 +14,24 @@
   color: var(--fg-muted);
   z-index: 14;
 
+  /* Reset button defaults so it still looks like the strip it always was. */
+  appearance: none;
+  border-left: 0;
+  border-right: 0;
+  border-bottom: 0;
+  text-align: left;
+  width: auto;
+  cursor: pointer;
+  font: inherit;
+  font-family: var(--font-mono);
+  font-size: 12px;
+
+  &:hover .command.static { color: var(--accent); }
+  &:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: -2px;
+  }
+
   .user {
     color: var(--accent-green);
   }
@@ -24,6 +42,10 @@
   .command {
     color: var(--fg);
   }
+
+  /* Desktop: show cycling decoration. Hidden on mobile via media query. */
+  .command.static { display: none; }
+  .command.cycle  { display: inline; }
 
   .cursor {
     display: inline-block;
@@ -43,5 +65,9 @@
   .terminal-prompt {
     left: 0;
     padding: 0 16px;
+
+    /* Mobile: swap cycling decoration for a static "cd _" launcher prompt. */
+    .command.cycle  { display: none; }
+    .command.static { display: inline; color: var(--accent); }
   }
 }
