@@ -1,101 +1,92 @@
+// ---------------------------------------------------------------------------
+// Runtime theme tokens. Components reference var(--*) so the toggle on
+// <html data-theme="…"> can flip the palette without rebuilding SCSS.
+// ---------------------------------------------------------------------------
+
+:root,
+:root[data-theme="dark"] {
+  --bg: #{$bg-black};
+  --bg-elevated: #{$bg-elevated};
+  --fg: #{$fg-white};
+  --fg-muted: #{$fg-muted};
+  --fg-dim: #{$fg-dim};
+  --border: #{$border-soft};
+  --border-mid: #{$border-mid};
+  --accent: #{$accent-yellow};
+  --accent-amber: #{$accent-amber};
+  --accent-blue: #{$accent-blue};
+  --accent-red: #{$accent-red};
+  --accent-green: #{$accent-green};
+  --accent-orange: #{$accent-orange};
+  --font-mono: #{$font-mono};
+  --font-sans: #{$font-sans};
+  --sidebar-width: #{$sidebar-width};
+  --topbar-height: #{$topbar-height};
+  --terminal-height: #{$terminal-height};
+}
+
+:root[data-theme="light"] {
+  --bg: #fafafa;
+  --bg-elevated: #ffffff;
+  --fg: #111111;
+  --fg-muted: rgba(0, 0, 0, 0.6);
+  --fg-dim: rgba(0, 0, 0, 0.35);
+  --border: rgba(0, 0, 0, 0.08);
+  --border-mid: rgba(0, 0, 0, 0.14);
+  --accent: #c47f10;
+  --accent-amber: #b06800;
+}
+
 * {
-  transition: .7s;
-  margin : 0;
-  padding : 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 #app {
- text-align: center;
- height: 100%;
+  min-height: 100%;
+  position: relative;
 }
 
-// @import url('https://fonts.googleapis.com/css?family=Raleway:300,400,500,600,700');
-// //raleway
-// @import url('https://fonts.googleapis.com/css?family=Roboto:300,400,500,700');
-// //Roboto
-// @import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700');
-// //Open Sans
-// @import url('https://fonts.googleapis.com/css?family=Ubuntu:300,400,500,700');
-// //Ubuntu
-@import url('https://fonts.googleapis.com/css?family=Lato:100,300,400,700');
-// Lato
+a {
+  color: var(--fg);
+  text-decoration: none;
+  transition: color 0.2s ease;
 
-html, body {
-  height : 100%;
-  width : 100%;
-  background-color: $secondary-color !important;
-  // color: rgba(255, 255, 255, 0.65);
-  color: $shiny-gray !important;
-  font: {
-    family : 'Lato' !important;
-    weight: 300 !important;
-  }
-}
-
-.app {
-  text-align: center;
-  height: 100%;
-	display : flex;
-	justify-content:center;
-	align-items: center;
-  z-index: 0;
-
-  .container {
-    top : 25vh;
-    position: absolute;
+  &:hover {
+    color: var(--accent);
   }
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font : {
-    weight : 300 !important;
-  }
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  color: var(--fg);
 }
 
-a {
-    font-weight: 300 !important;
-    text-decoration: none !important;
-    color: $primary-color  !important;
-    transition: color 0.3s ease;
-}
 p {
-  letter-spacing: 1px;
+  color: var(--fg-muted);
 }
 
-.heading {
-  font-size : 8vw;
-  padding: 0 15px;
-
-  @media screen and (min-width: $break-mobile-large) {
-    font-size : 5vw;
-  }
-  @media screen and (min-width: $break-small-desktop) {
-    font-size : 40px;
-  }
-}
-.subheading {
-  font-size : 6vw;
-  padding: 0 15px;
-
-  @media screen and (min-width: $break-mobile-large) {
-    font-size : 4vw;
-  }
-  @media screen and (min-width: $break-small-desktop) {
-    font-size : 28px;
-  }
+code, pre, .mono {
+  font-family: var(--font-mono);
 }
 
-.subtitle {
-  color : $tertiary-color;
-  margin-bottom: 10px;
-  font-weight: 100;
-  padding :10px;
-  border:  {
-    bottom : 2px;
-    style : none none dotted;
-  }
-  // border-bottom : 2px; border-style: none none dotted;
-}
-.hide{
-  opacity: 0;
+::selection {
+  background: var(--accent);
+  color: var(--bg);
 }

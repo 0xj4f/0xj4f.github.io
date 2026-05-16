@@ -1,0 +1,71 @@
+name: ci
+
+on:
+  push:
+    branches:
+      - '**'
+
+permissions:
+  contents: write
+
+env:
+  MAJOR_VERSION: 2
+  MINOR_VERSION: 0
+  NODE_VERSION: '20'
+
+jobs:
+  build:
+    name: build
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: ${{ env.NODE_VERSION }}
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build
+        run: npm run build
+
+  tag:
+    name: tag (master only)
+    needs: build
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout (full history + tags)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Compute next version
+        id: ver
+        run: |
+          PREFIX="v${MAJOR_VERSION}.${MINOR_VERSION}"
+          LAST=$(git tag --list "${PREFIX}.*" --sort=-v:refname | head -n1)
+          if [ -z "$LAST" ]; then
+            PATCH=0
+          else
+            CURRENT=$(echo "$LAST" | sed -E "s/^${PREFIX}\.([0-9]+)$/\1/")
+            PATCH=$((CURRENT + 1))
+          fi
+          NEW_TAG="${PREFIX}.${PATCH}"
+          echo "new_tag=${NEW_TAG}" >> "$GITHUB_OUTPUT"
+          echo "Previous tag: ${LAST:-<none>}"
+          echo "Next tag:     ${NEW_TAG}"
+
+      - name: Create and push tag
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "0xj4f"
+          git config user.email "jeanandrewfuentes@gmail.com"
+          git tag -a "${{ steps.ver.outputs.new_tag }}" -m "Release ${{ steps.ver.outputs.new_tag }}"
+          git push origin "${{ steps.ver.outputs.new_tag }}"

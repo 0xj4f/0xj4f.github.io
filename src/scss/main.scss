@@ -1,12 +1,15 @@
-// @import url('https://fonts.googleapis.com/css?family=Montserrat:300,400,500,600,700,800|Open+Sans:300,400,600,700,800|Raleway:300,400,500,600,700,800|Ubuntu:300,400,500,700');
+// Fonts
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+// Tokens (SCSS variables — must come before partials that use them)
 @import 'variables';
+
+// Global resets + CSS custom properties for theme
 @import 'components/global';
-@import 'components/components';
-@import 'components/nav';
-@import 'components/home';
-@import 'components/carousel';
-@import 'components/social-media';
-@import 'components/about';
-@import 'components/skill-page';
-@import 'components/experience-page';
-@import 'components/projects';
+
+// Layout chrome (Phase 2 stubs, populated in Phase 4)
+@import 'components/layout';
+@import 'components/sidebar';
+@import 'components/topbar';
+@import 'components/terminal';
+@import 'components/system-status';

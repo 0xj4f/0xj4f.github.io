@@ -1,0 +1,45 @@
+// ---------------------------------------------------------------------------
+// Top-level layout shell — fixed sidebar + top bar + bottom terminal,
+// scrollable main content in the middle.
+// ---------------------------------------------------------------------------
+
+.app-shell {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+}
+
+.app-content {
+  margin-left: var(--sidebar-width);
+  padding-top: var(--topbar-height);
+  padding-bottom: var(--terminal-height);
+  min-height: 100vh;
+}
+
+.particle-bg {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+// Fixed shell children (sidebar / topbar / terminal / status) already create
+// their own stacking contexts via position:fixed + z-index, so they layer
+// above .particle-bg (z-index 0) without needing an extra rule.
+
+// Page padding default
+.page {
+  padding: 32px 48px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+@media (max-width: $break-tablet) {
+  .app-content {
+    margin-left: 0;
+  }
+  .page {
+    padding: 24px 20px;
+  }
+}
