@@ -6,7 +6,15 @@ on:
       - '**'
 
 permissions:
-  contents: write
+  contents: write   # required for tag push
+  pages: write      # required for Pages deployment
+  id-token: write   # required for Pages OIDC trust
+
+# Only one Pages deploy at a time across the repo. Don't cancel in-flight
+# deploys — let them finish so we never publish a half-uploaded artifact.
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 env:
   MAJOR_VERSION: 2
@@ -33,9 +41,28 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Upload Pages artifact
+        if: github.ref == 'refs/heads/master'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    name: deploy (master only)
+    needs: build
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
   tag:
     name: tag (master only)
-    needs: build
+    needs: deploy
     if: github.ref == 'refs/heads/master'
     runs-on: ubuntu-latest
     steps:
