@@ -3,7 +3,10 @@
     <header class="head">
       <p class="slug"><span class="dim">//</span> /projects</p>
       <h1>Projects</h1>
-      <p class="tagline">Tools, labs and research from the DEV / SEC / OPS surface.</p>
+      <p class="tagline">Things I build to understand systems better.
+
+Some are tools. Some are labs. Some are experiments.
+All of them exist because I wanted to learn something deeply or solve a real problem.</p>
     </header>
 
     <section v-if="featured.length" class="block">
@@ -111,8 +114,11 @@ h1 {
 .tagline {
   font-family: var(--font-mono);
   font-size: 13px;
+  line-height: 1.65;
   color: var(--fg-muted);
+  white-space: pre-line;
   margin: 0;
+  max-width: 720px;
 }
 
 .block { margin-bottom: 36px; }

@@ -1,8 +1,8 @@
 export default [
-  { label: 'DevOps / Infrastructure', percent: 90 },
-  { label: 'Security / Red Team', percent: 80 },
-  { label: 'Cloud (AWS/Azure)', percent: 85 },
-  { label: 'Automation / Scripting', percent: 95 },
-  { label: 'Monitoring / Logging', percent: 80 },
-  { label: 'AI / Data / Intelligence', percent: 70 }
+  { label: 'Security / Offensive' },
+  { label: 'Security / Defensive' },
+  { label: 'DevOps / Infrastructure' },
+  { label: 'DevOps / AWS/Azure' },
+  { label: 'Monitoring / Logging' },
+  { label: 'Automation / Scripting' }
 ]

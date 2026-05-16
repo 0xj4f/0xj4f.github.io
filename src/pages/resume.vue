@@ -4,10 +4,10 @@
       <div class="meta">
         <p class="slug"><span class="dim">//</span> /resume</p>
         <h1>Jean Andrew Fuentes</h1>
-        <p class="role-line">{{ profile.role }} · Red Team Learner · Security Automation Builder</p>
+        <p class="role-line">{{ profile.role }} · Offensive Security · Secure System Architecture</p>
         <p class="loc">{{ profile.location }} ({{ profile.gmt }})</p>
         <p class="contact">
-          <a href="mailto:andrew.fuentes@weareadaptive.com">andrew.fuentes@weareadaptive.com</a>
+          <a href="mailto:0xj4f.sh@gmail.com">0xj4f.sh@gmail.com</a>
           <span class="sep">·</span>
           <a href="https://github.com/0xj4f" target="_blank" rel="noopener">github.com/0xj4f</a>
           <span class="sep">·</span>
@@ -188,7 +188,9 @@ function onPrint() {
   font-size: 14px;
   line-height: 1.65;
   color: var(--fg);
+  white-space: pre-line;
   margin: 0 4px 24px;
+  max-width: 760px;
 }
 
 .experience-block { margin-bottom: 28px; }

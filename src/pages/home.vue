@@ -9,7 +9,7 @@
           <span class="tw-text">{{ output }}</span>
           <span class="tw-cursor" aria-hidden="true"></span>
         </h1>
-        <p class="tagline">{{ profile.tagline }}</p>
+        <p class="tagline">{{ profile.heroTagline }}</p>
         <div class="accent-bar" aria-hidden="true"></div>
         <div class="cta-row">
           <RouterLink :to="hero.primaryCta.path" class="cta primary">

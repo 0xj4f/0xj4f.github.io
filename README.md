@@ -1,6 +1,6 @@
 # 0xj4f
 
-> **Jean Andrew Fuentes** — DevSecOps Engineer. Red Team Learner. Security Automation Builder.
+> **Jean Andrew Fuentes** — DevSecOps Engineer. Offensive Security. Security Automation Builder.
 > Part Dev. Part Sec. Part Ops.
 
 Personal cyber-intelligence terminal. Building offensive security tools, cloud attack graphs, detection labs, and AI-assisted intelligence systems.

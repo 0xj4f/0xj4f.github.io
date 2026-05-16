@@ -1,5 +1,5 @@
 export default {
-  summary: 'DevSecOps Engineer bridging development, security and operations to build secure, observable and resilient systems. Focus areas: ISO27001, NIST-CSF2, DevSecOps platform design, SIEM, threat modelling and security automation. Builds tools and labs that map systems, expose weak paths and turn raw technical information into practical intelligence.',
+  summary: 'DevSecOps Engineer focused on security automation, cloud security, vulnerability management, SIEM, threat modeling, and secure delivery workflows.\n\nI build tools and processes that help teams detect risk earlier, reduce repetitive security work, and make infrastructure easier to understand.',
 
   experience: [
     {
@@ -8,10 +8,11 @@ export default {
       when: 'May 2024 - Present',
       bullets: [
         'ISO27001 and NIST-CSF2 control implementation across the DevSecOps platform.',
-        'Designed and built secure platform tooling — pipeline templates, secret management, policy-as-code.',
+        'Designed and built secure platform tooling to Protect Software Supply Chain.',
         'SIEM design and rule engineering.',
         'Threat modelling for trading-platform services and customer-facing systems.',
-        'Built security automation tools that fold scanning, triage and remediation into the developer workflow.'
+        'Built security automation tools.',
+        'Built and designed Agentic Systems in Security Context.'
       ]
     },
     {

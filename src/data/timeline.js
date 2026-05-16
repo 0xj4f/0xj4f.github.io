@@ -5,15 +5,15 @@ export default [
     years: '2016 - 2017',
     role: 'Frontend / Web Developer',
     company: '',
-    description: 'Started my journey building websites and frontend experiences.',
+    description: 'Started with websites, interfaces, WordPress templates, and frontend work. This is where design became code.',
     side: 'left',
     accent: 'blue'
   },
   {
     years: '2017 - 2019',
-    role: 'Full Stack Software Engineer',
+    role: 'Full Stack Software Engineer @ Whitecloak Technologies',
     company: '',
-    description: 'Built web applications, APIs and systems for various industries.',
+    description: 'Built web apps, APIs, backend systems, banking features, e-commerce flows, and internal business tools.',
     side: 'right',
     accent: 'blue'
   },
@@ -21,7 +21,7 @@ export default [
     years: '2019 - 2022',
     role: 'DevOps Engineer @ ING',
     company: '',
-    description: 'Built automation, monitoring and secure infrastructure for enterprise systems.',
+    description: 'Moved deeper into infrastructure, automation, monitoring, Kubernetes, pipelines, and secure delivery workflows.',
     side: 'left',
     accent: 'blue'
   },
@@ -29,7 +29,7 @@ export default [
     years: '2022 - 2023',
     role: 'DevOps Engineer @ Samsung Research',
     company: '',
-    description: 'DevOps initiatives, OpenShift, 5G infra and platform engineering.',
+    description: 'Worked on OpenShift, 5G infrastructure, platform engineering, container workflows, and team-wide DevOps practices.',
     side: 'right',
     accent: 'green'
   },
@@ -37,7 +37,7 @@ export default [
     years: '2023 - 2024',
     role: 'DevSecOps Engineer @ Kyckr',
     company: '',
-    description: 'Pipeline as a Service · Vulnerability management · Cloud migration · Security automation.',
+    description: 'Worked on pipeline-as-a-service, vulnerability management, cloud migration, remediation workflows, and security automation.',
     side: 'left',
     accent: 'orange'
   },
