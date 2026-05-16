@@ -9,7 +9,7 @@ export default {
       bullets: [
         'ISO27001 and NIST-CSF2 control implementation across the DevSecOps platform.',
         'Designed and built secure platform tooling — pipeline templates, secret management, policy-as-code.',
-        'SIEM design and rule engineering; correlated detections across cloud and application layers.',
+        'SIEM design and rule engineering.',
         'Threat modelling for trading-platform services and customer-facing systems.',
         'Built security automation tools that fold scanning, triage and remediation into the developer workflow.'
       ]

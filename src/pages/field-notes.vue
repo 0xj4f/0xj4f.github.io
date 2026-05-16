@@ -17,10 +17,10 @@
         :to="{ name: 'field-note', params: { slug: post.slug } }"
         class="card"
       >
-        <div class="cover">
-          <img v-if="post.cover" :src="post.cover" :alt="post.coverAlt || ''" loading="lazy" />
+        <div v-if="post.cover" class="cover">
+          <img :src="post.cover" :alt="post.coverAlt || ''" loading="lazy" />
         </div>
-        <div class="card-body">
+        <div class="card-body" :class="{ 'no-cover': !post.cover }">
           <p class="card-meta">
             <span class="date">{{ formatDate(post.date) }}</span>
             <span v-for="t in post.tags" :key="t" class="tag">#{{ t }}</span>
@@ -124,6 +124,9 @@ h1 {
 
 .card-body {
   padding: 16px 18px 18px;
+}
+.card-body.no-cover {
+  padding-top: 22px;
 }
 
 .card-meta {

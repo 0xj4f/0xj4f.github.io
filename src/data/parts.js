@@ -18,12 +18,12 @@ export default [
     title: 'PART',
     accent: 'SEC',
     icon: 'ShieldHalf',
-    subtitle: 'I study how systems break so we can build and operate them more securely.',
+    subtitle: 'I think adversarial. I hunt weaknesses, model threats, and build detections.',
     bullets: [
       'Offensive Security',
       'Vulnerability Management',
-      'Threat Modeling',
-      'Detection Engineering',
+      'Threat Modelling',
+      'SIEM & Detection Engineering',
       'Security Automation'
     ]
   },
@@ -32,11 +32,12 @@ export default [
     title: 'PART',
     accent: 'OPS',
     icon: 'Boxes',
-    subtitle: 'I automate infrastructure, pipelines and operations to deliver and scale securely.',
+    subtitle: 'I automate infrastructure, ship reliable systems, and keep everything observable.',
     bullets: [
       'Linux Administration',
-      'Cloud & Containers',
-      'CI/CD & GitOps',
+      'Containers & Kubernetes',
+      'Cloud (AWS & Azure)',
+      'CI/CD',
       'Monitoring & Logging',
       'Infrastructure as Code'
     ]

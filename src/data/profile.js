@@ -5,13 +5,13 @@ export default {
   location: 'Philippines',
   gmt: 'GMT+8',
   avatar: 'https://avatars.githubusercontent.com/u/21142513?v=4',
-  tagline: 'A systems thinker, builder and security enthusiast.\nI bridge development, security and operations to build secure, observable and resilient systems.',
+  tagline: 'A systems thinker, builder, offensive and defensive security operator.\nI bridge development, security and operations to build, attack and defend resilient systems.',
   whoami: ['DevSecOps Engineer | Offensive and Defensive Security | Security Automation Builder'],
   philosophy: [
     {
       quote: 'Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat.',
       attribution: 'Sun Tzu',
-      reflection: 'Learned this the hard way on my OSCP journey — it\'s not enough to learn to hack. You need a tight methodology to enforce it, to save time.'
+      reflection: 'Learned this the hard way on my OSCP journey — it\'s not enough to learn to hack. You need a tight methodology to enforce it.'
     },
     {
       quote: 'Fail Fast. Learn Fast.'

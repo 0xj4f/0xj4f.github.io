@@ -5,7 +5,6 @@ export default [
   { path: '/profile', label: '/profile', icon: 'User' },
   { path: '/projects', label: '/projects', icon: 'Folder' },
   { path: '/field-notes', label: '/field-notes', icon: 'Notebook' },
-  { path: '/intelligence', label: '/intelligence', icon: 'Eye' },
   { path: '/resume', label: '/resume', icon: 'FileText' },
   { path: '/contact', label: '/contact', icon: 'Mail' }
 ]
